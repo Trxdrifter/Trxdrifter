@@ -25,7 +25,7 @@ I'm a 19-year-old Cybersecurity student based in Nigeria, on a mission to become
 
 I'm currently in the early stages of my journey — learning actively every day, building real skills on hands-on platforms, and working toward my first certifications. My long-term goal is OSCP and a remote career working with clients globally.
 
-- 🎓 Studying **Cybersecurity** at university — graduating 2026
+- 🎓 Studying **Cybersecurity** at university — graduating 2027
 - 🔭 Currently learning: **Linux, Networking fundamentals, Web hacking**
 - 🛠️ Practicing on: **TryHackMe** and **HackTheBox**
 - 🎯 Next milestone: **eJPT Certification**
